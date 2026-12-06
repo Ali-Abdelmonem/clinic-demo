@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيادة ابتسامتك لطب وتجميل الأسنان</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--ink:#15233f;--muted:#586580;--line:#dbe2ec;--brand:#1f4fa3;--soft:#e5edfa;--wa:#0b7a45;--err:#b3261e;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.75 Alexandria,Tahoma,sans-serif}
+h1,h2,p,ul,dl,dd{margin:0;padding:0}
+h1,h2{line-height:1.35;text-wrap:balance}
+.wrap{max-width:1080px;margin:auto;padding-inline:20px}
+.demo{background:#15233f;color:#fff;text-align:center;font-size:13px;padding:6px 16px}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
+.logo b{display:block;font-size:19px;line-height:1.4}.logo span{color:var(--muted);font-size:13px}
+.btn{display:inline-flex;justify-content:center;align-items:center;min-height:48px;padding:10px 22px;border:0;border-radius:10px;background:var(--brand);color:#fff;font:700 16px Alexandria,Tahoma,sans-serif;text-decoration:none;cursor:pointer}
+.btn.wa{background:var(--wa);width:100%}.btn.line{background:none;color:var(--brand);border:1.5px solid var(--brand)}
+:focus-visible{outline:3px solid #f0a92b;outline-offset:2px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding-block:40px 64px}
+.hero h1{font-size:clamp(30px,5vw,46px)}.hero .intro{margin-top:16px;color:var(--muted);font-size:18px;max-width:36ch}
+.hero .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:14px;min-width:0}
+form h2{font-size:21px}
+label{display:grid;gap:5px;font-weight:500;font-size:14px;min-width:0}
+input,select{width:100%;min-width:0;min-height:48px;padding:9px 12px;border:1px solid #b8c3d4;border-radius:10px;background:#fff;color:var(--ink);font:400 16px Alexandria,Tahoma,sans-serif}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#msg{color:var(--err);font-size:14px}#msg:empty{display:none}
+.small{color:var(--muted);font-size:13px}
+.band{background:var(--card);border-block:1px solid var(--line);padding-block:56px}
+.band h2,.visit h2{font-size:28px}
+.services{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;margin:20px 0 14px}
+.services li{display:flex;justify-content:space-between;gap:16px;padding-block:16px;border-bottom:1px solid var(--line)}
+.services b{display:block}.services span{color:var(--muted);font-size:14px}.services strong{white-space:nowrap;color:var(--brand)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding-block:56px}
+.visit dl{margin-top:14px}.visit dl div{display:flex;justify-content:space-between;gap:16px;padding-block:10px;border-bottom:1px solid var(--line)}
+.visit dd{font-weight:500}.place{background:var(--soft);border-radius:18px;padding:28px}.place p{margin:10px 0 20px}
+footer{padding-block:24px 40px;color:var(--muted);font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:780px){.hero,.visit{grid-template-columns:minmax(0,1fr);gap:30px}.hero{padding-block:20px 44px}.services{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo" id="demo">نموذج تجريبي: العيادة والأسعار غير حقيقية</div>
+<header><div class="wrap"><div class="logo"><b data-t="name">عيادة ابتسامتك</b><span data-t="specialty">لطب وتجميل الأسنان</span></div><a class="btn" href="#book">احجز</a></div></header>
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1 data-t="headline">احجز كشف الأسنان في دقيقة</h1>
+      <p class="intro" data-t="intro">اختار الخدمة واليوم المناسب، وابعت الحجز على واتساب. العيادة هترد عليك وتأكد الميعاد.</p>
+      <div class="links"><a class="btn line" href="#services">الخدمات والأسعار</a><a class="btn line" id="call" hidden>اتصل بينا</a></div>
+    </div>
+    <form id="book" novalidate>
+      <h2>احجز ميعادك</h2>
+      <label>الاسم<input id="f-name" autocomplete="name" maxlength="60"></label>
+      <label>الخدمة<select id="f-service"><option>كشف واستشارة</option><option>تنظيف وتلميع</option><option>حشو تجميلي</option><option>علاج عصب</option><option>تبييض الأسنان</option><option>تقويم الأسنان</option></select></label>
+      <div class="two"><label>اليوم<input id="f-date" type="date"></label><label>الفترة<select id="f-period"><option>بعد الظهر</option><option>بالليل</option></select></label></div>
+      <p id="msg" role="alert"></p><noscript><p class="small">زرار الحجز محتاج الصفحة تتفتح في متصفح زي Safari أو Chrome.</p></noscript>
+      <button class="btn wa">ابعت الحجز على واتساب</button>
+      <p class="small">الميعاد بيتأكد لما العيادة ترد عليك.</p>
+    </form>
+  </section>
+  <section class="band" id="services"><div class="wrap"><h2>الخدمات والأسعار</h2><ul class="services" id="list"><li><div><b>كشف واستشارة</b><span>فحص وخطة علاج</span></div><strong>300 جنيه</strong></li><li><div><b>تنظيف وتلميع</b><span>إزالة الجير والتصبغات</span></div><strong>من 600 جنيه</strong></li><li><div><b>حشو تجميلي</b><span>بلون السن</span></div><strong>من 800 جنيه</strong></li><li><div><b>علاج عصب</b><span>حسب السن والحالة</span></div><strong>من 1,500 جنيه</strong></li><li><div><b>تبييض الأسنان</b><span>جلسة في العيادة</span></div><strong>من 3,000 جنيه</strong></li><li><div><b>تقويم الأسنان</b><span>معدني أو شفاف</span></div><strong>بعد الكشف</strong></li></ul><p class="small" data-t="priceNote">السعر النهائي بيتحدد بعد الكشف.</p></div></section>
+  <section class="wrap visit">
+    <div><h2>مواعيد العمل</h2><dl id="hours"><div><dt>السبت إلى الأربعاء</dt><dd>2 ظهرًا – 10 مساءً</dd></div><div><dt>الخميس</dt><dd>2 ظهرًا – 8 مساءً</dd></div><div><dt>الجمعة</dt><dd>إجازة</dd></div></dl></div>
+    <div class="place"><h2>العنوان</h2><p data-t="address">مدينة نصر، القاهرة</p><a class="btn" id="map" target="_blank" rel="noopener">افتح الخريطة</a></div>
+  </section>
+</main>
+<footer class="wrap"><span data-t="name">عيادة ابتسامتك</span> <span data-t="specialty">لطب وتجميل الأسنان</span></footer>
+<script>// بيانات العميل: ده الملف الوحيد اللي بيتغير لكل عميل جديد.
+window.SITE = {
+  demo: true,                       // false لما يبقى موقع عميل حقيقي (بيشيل شريط "نموذج تجريبي")
+  name: "عيادة ابتسامتك",
+  specialty: "لطب وتجميل الأسنان",
+  headline: "احجز كشف الأسنان في دقيقة",
+  intro: "اختار الخدمة واليوم المناسب، وابعت الحجز على واتساب. العيادة هترد عليك وتأكد الميعاد.",
+  whatsapp: "",                    // رقم العميل دولي من غير + مثال: 201001234567. لو فاضي، واتساب هيسألك تبعت لمين
+  phone: "",                       // رقم المكالمات. لو فاضي، زرار الاتصال مش هيظهر
+  address: "مدينة نصر، القاهرة",
+  mapQuery: "Nasr City, Cairo",     // العنوان زي ما بيتكتب في خرائط جوجل
+  priceNote: "السعر النهائي بيتحدد بعد الكشف.",
+  services: [
+    { name: "كشف واستشارة", price: "300 جنيه", note: "فحص وخطة علاج" },
+    { name: "تنظيف وتلميع", price: "من 600 جنيه", note: "إزالة الجير والتصبغات" },
+    { name: "حشو تجميلي", price: "من 800 جنيه", note: "بلون السن" },
+    { name: "علاج عصب", price: "من 1,500 جنيه", note: "حسب السن والحالة" },
+    { name: "تبييض الأسنان", price: "من 3,000 جنيه", note: "جلسة في العيادة" },
+    { name: "تقويم الأسنان", price: "بعد الكشف", note: "معدني أو شفاف" }
+  ],
+  hours: [
+    { days: "السبت إلى الأربعاء", time: "2 ظهرًا – 10 مساءً" },
+    { days: "الخميس", time: "2 ظهرًا – 8 مساءً" },
+    { days: "الجمعة", time: "إجازة" }
+  ],
+  closedDay: 5,                     // يوم الإجازة: الأحد 0 ... الجمعة 5، السبت 6. مفيش إجازة = -1
+  periods: ["بعد الظهر", "بالليل"]
+};
+
+["list","hours","f-service","f-period"].forEach(i=>document.getElementById(i).replaceChildren());</script>
+<script>
+const S = window.SITE, $ = id => document.getElementById(id);
+document.querySelectorAll("[data-t]").forEach(e => e.textContent = S[e.dataset.t] || "");
+document.title = S.name + " " + S.specialty;
+$("demo").hidden = !S.demo;
+const el = (tag, text) => { const e = document.createElement(tag); e.textContent = text; return e; };
+S.services.forEach(s => {
+  const li = document.createElement("li"), d = document.createElement("div");
+  d.append(el("b", s.name), el("span", s.note)); li.append(d, el("strong", s.price));
+  $("list").append(li); $("f-service").append(el("option", s.name));
+});
+S.periods.forEach(p => $("f-period").append(el("option", p)));
+S.hours.forEach(h => { const d = document.createElement("div"); d.append(el("dt", h.days), el("dd", h.time)); $("hours").append(d); });
+$("map").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(S.mapQuery);
+if (S.phone) { $("call").href = "tel:" + S.phone; $("call").hidden = false; }
+const n = new Date(), today = [n.getFullYear(), String(n.getMonth() + 1).padStart(2, "0"), String(n.getDate()).padStart(2, "0")].join("-");
+$("f-date").min = today;
+function bookingLink() {
+  const name = $("f-name").value.trim(), date = $("f-date").value;
+  if (!name) return { error: "اكتب اسمك.", field: "f-name" };
+  if (!date || date < today) return { error: "اختار يوم من النهارده أو بعده.", field: "f-date" };
+  const day = new Date(date + "T12:00:00");
+  if (day.getDay() === S.closedDay) return { error: "العيادة إجازة في اليوم ده. اختار يوم تاني.", field: "f-date" };
+  const text = ["السلام عليكم، عايز أحجز في " + S.name, "الاسم: " + name, "الخدمة: " + $("f-service").value,
+    "اليوم: " + day.toLocaleDateString("ar-EG", { weekday: "long", day: "numeric", month: "long" }), "الفترة: " + $("f-period").value].join("\n");
+  return { url: "https://wa.me/" + S.whatsapp + "?text=" + encodeURIComponent(text), text };
+}
+$("book").addEventListener("submit", e => {
+  e.preventDefault();
+  const r = bookingLink();
+  $("msg").textContent = r.error || "";
+  if (r.error) return $(r.field).focus();
+  location.href = r.url;
+});
+</script>
+</body>
+</html>
